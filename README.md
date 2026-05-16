@@ -31,5 +31,7 @@ This is not just another toolkit — it’s a mindset. Embrace the chaos, master
 
 Ready to transform your ideas into reality?
 git clone https://github.com/yourusername/kali-nexus.git
+
 cd kali-nexus
+
 Built with passion in India 🇮🇳
