@@ -28,3 +28,5 @@ Modern AI integrations
 Philosophy
 Kali teaches us that destruction is necessary for creation. In the same way, KaliNexus encourages developers to remove unnecessary patterns, kill bad code, and rise with stronger, cleaner, and more powerful solutions.
 This is not just another toolkit — it’s a mindset. Embrace the chaos, master the power, and build without fear.
+git clone https://github.com/yourusername/kali-nexus.git
+cd kali-nexus
